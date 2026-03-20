@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <title>Flex Form</title>
+  </head>
+  <body>
+    <div class="reg-container">
+      <div class="reg-header">
+        <h1>CREATE AN ACCOUNT</h1>
+        <p>We always keep your name and email address private.</p>
+      </div>
+      <form>
+        <div class="input-data">
+          <input type="text" id="first-name" placeholder="First name" />
+          <input type="text" id="last-name" placeholder="Last name" />
+          <input type="text" id="display-name" placeholder="Display Name" />
+          <input type="email" id="email" placeholder="Email Address" />
+          <input type="password" id="pass" placeholder="Password" />
+          <input type="password" id="pass-confirm" placeholder="Password Confirmation" />
+        </div>
+        <div class="role-select">
+          <div class="role-box">
+            <input type="radio" id="buyer" name="acc_type" value="buyer" checked />
+            <label for="buyer" class="role-text">
+              <p class="role-title">Join As a Buyer</p>
+              <p class="role-desc">
+                I am looking for a Name, Logo or Tagline for my business, brand or product.
+              </p>
+            </label>
+          </div>
+          <div class="role-box">
+            <input type="radio" id="seller" name="acc_type" value="seller" />
+            <label for="seller" class="role-text">
+              <p class="role-title">Join As a Creative or Marketplace Seller</p>
+              <p class="role-desc">
+                I plan to submit name ideas, Logo designs or sell names in Domain Marketplace.
+              </p>
+            </label>
+          </div>
+        </div>
+        <div class="marketing-check">
+          <input type="checkbox" id="marketing" />
+          <label for="marketing"
+            >Allow Squadhelp to send marketing/promotional offers from time to time</label
+          >
+        </div>
+        <button type="submit" class="submit-btn">Create account</button>
+      </form>
+    </div>
+  </body>
+</html>
